@@ -1,27 +1,27 @@
 class Speckit < Formula
   desc "A two-pane terminal dashboard for GitHub Spec Kit projects"
   homepage "https://github.com/khairu-aqsara/speckit-viewer"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.0/speckit_0.1.0_darwin_arm64.tar.gz"
-      sha256 "c6a056d97b2f164303c66c6af82e0e3d0e68e78ddc5d3883d17d3d8f5fecbd5c"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.1/speckit_0.1.1_darwin_arm64.tar.gz"
+      sha256 "7218b63db9c8236407472087af26824283985c5af372fef627e41d1a6df0917d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.0/speckit_0.1.0_darwin_amd64.tar.gz"
-      sha256 "c811685b1e887d036d01e423e9bbbd28b79e5732bf8d0bf27e4a385d4612ffeb"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.1/speckit_0.1.1_darwin_amd64.tar.gz"
+      sha256 "18eddd20b268e1fdb0257b4d173237f18a4c2e140d8caa6fa1d32e53a9057995"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.0/speckit_0.1.0_linux_arm64.tar.gz"
-      sha256 "71df17243a2dc1f6e39ea519ad85da10493e47a2626e8e7ebb2dd53e6c4386b0"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.1/speckit_0.1.1_linux_arm64.tar.gz"
+      sha256 "84b34eb9af33edfad9767da076d25371e690aed52625073e30b8715b22038fb7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.0/speckit_0.1.0_linux_amd64.tar.gz"
-      sha256 "8ca7188e9095a8e26042300607346c45300bbc0a32236c58ea39410bb85cfea2"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.1/speckit_0.1.1_linux_amd64.tar.gz"
+      sha256 "7ed91c8eb35066bb96f6cc66817b4c5521d4d242c817e1a014d5b360d2d92d24"
     end
   end
 
