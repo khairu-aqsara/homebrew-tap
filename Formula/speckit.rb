@@ -5,20 +5,20 @@
 class Speckit < Formula
   desc "A two-pane terminal dashboard for GitHub Spec Kit projects"
   homepage "https://github.com/khairu-aqsara/speckit-viewer"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.2/speckit_0.1.2_darwin_amd64.tar.gz"
-      sha256 "3a4d28e2830c40f28bc317b59f7551ec59bbd4bf510e9087596a93d2867a80a5"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.3/speckit_0.1.3_darwin_amd64.tar.gz"
+      sha256 "d57721a1aef3d040ad2b5c1b58b97b08cbdde36de33b070401c0d3c9b2d58090"
 
       define_method(:install) do
         bin.install "speckit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.2/speckit_0.1.2_darwin_arm64.tar.gz"
-      sha256 "eefd4b6d93e4aef05b8a8c4062fa783f3a2ff74f17a142bcb7e4ed9eaefbf6ca"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.3/speckit_0.1.3_darwin_arm64.tar.gz"
+      sha256 "a7aecb86da028b5d576b0f986ae2b60ffb443b99e7bf6d4dca4e6ddf8a3052d5"
 
       define_method(:install) do
         bin.install "speckit"
@@ -28,15 +28,15 @@ class Speckit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.2/speckit_0.1.2_linux_amd64.tar.gz"
-      sha256 "96c2a44e9e284645254bd53c64bc93b88cfb011a8237e40710c4836fb349b8d4"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.3/speckit_0.1.3_linux_amd64.tar.gz"
+      sha256 "997a4785b7eed8a9bd0c4f52aa7831323acc55fc5bea0ae4fad68e4e0d993a18"
       define_method(:install) do
         bin.install "speckit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.2/speckit_0.1.2_linux_arm64.tar.gz"
-      sha256 "68226baee1e29f576c79a00e50a01abbbeef5c6e2ef16e7ffbff54c921166517"
+      url "https://github.com/khairu-aqsara/speckit-viewer/releases/download/v0.1.3/speckit_0.1.3_linux_arm64.tar.gz"
+      sha256 "57d7c2c8dc7ae8b605e0625d3512425ae09c31a83be9fa51e3bdbb815d04f1a8"
       define_method(:install) do
         bin.install "speckit"
       end
